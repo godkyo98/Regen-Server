@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "kyo-regen",
+	"version": "1.0.0",
+	"name": "Kyo Regen",
+	"description": "He sinh thai tai sinh nguyen sinh (Rung, Quang ngam, Trung tu no) cho TEA Server.",
+	"authors": ["Kyo"],
+	"license": "MIT",
+	"environment": "*",
+	"icon": "assets/kyo-regen/icon.png",
+	"entrypoints": {
+		"main": [
+			"kyoregen.KyoRegen"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~26.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
